@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o parcool-legacy-1710.zip
+      - run: sed -i "s/1.4.1/1.4.9/" build.gradle
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
